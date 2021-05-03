@@ -1,6 +1,6 @@
 # High Level Flow
 
-[![IndiaVaccine CVC Search Flow](https://www.planttext.com/api/plantuml/svg/LO-z2W8n48JxVOeblI-GGiwB21Q28jflVjJ3CpasIU7RcvmvmMvslc6MwM8YJlar0f19WL5SecE1534N0LEXWnacyWd5ZeDFpjiPtzhn7-d9F9U4_cgmb4XJT2WEmT_3jf-frG3r1QxMlow9PqTi7gYk2XQp1bgLH4NZY9lZFaApAhLQuYaxVWD0LxmovmC0)](https://www.planttext.com/?text=LO-z2W8n48JxVOeblI-GGiwB21Q28jflVjJ3CpasIU7RcvmvmMvslc6MwM8YJlar0f19WL5SecE1534N0LEXWnacyWd5ZeDFpjiPtzhn7-d9F9U4_cgmb4XJT2WEmT_3jf-frG3r1QxMlow9PqTi7gYk2XQp1bgLH4NZY9lZFaApAhLQuYaxVWD0LxmovmC0)
+[![IndiaVaccine CVC Search Flow](https://www.planttext.com/api/plantuml/svg/LK_B2i8m4BplLoov-mCvI6sau45GHE-RXrgCIKcsY7zlKbl1s-xCxCniavaIZqyFm3rxXq9T59uS9NF7piUN0233CQ4uPvS4KiQn332Kizxq0mL6qQKOs0KxqTTv-PUqP1wBGdzdiCIaAPVGVGotk6qdrcg06e6hzSzBBfLAErZ0AfYj92ho7ZU7NOOPggpL4e-ZIsy0Q0fM_lm0)](https://www.planttext.com/?text=LK_B2i8m4BplLoov-mCvI6sau45GHE-RXrgCIKcsY7zlKbl1s-xCxCniavaIZqyFm3rxXq9T59uS9NF7piUN0233CQ4uPvS4KiQn332Kizxq0mL6qQKOs0KxqTTv-PUqP1wBGdzdiCIaAPVGVGotk6qdrcg06e6hzSzBBfLAErZ0AfYj92ho7ZU7NOOPggpL4e-ZIsy0Q0fM_lm0)
 
 1. User searches CVC on the website.
 2. Website queries the search API endpoints.
