@@ -1,5 +1,3 @@
-# Scraper
-
 Scraper code is present in the top-level `scraper` directory.
 
 1. Fetch District and State Mapping
