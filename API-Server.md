@@ -1,5 +1,3 @@
-# API Server
-
 This is the API Server backend that servers two functionalities for the India Vaccine portal:
 
 1. Search for CVCs
