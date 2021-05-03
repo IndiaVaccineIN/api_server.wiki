@@ -1,4 +1,4 @@
-The problem with current Google form at <https://docs.google.com/forms/d/1YNuGno812uudOPKYzNRZrZTnXKQwV6qRHfyHF3LdKh0/viewform>
+The problem with current Google form:
 
 1. The questions are distributed on various webpages. The volunteer can't see all the questions in one view. It's difficult for them to navigate the pages during the call.
 2. Public notes: Volunteer can not leave instructions for the next volunteer for a specific CVC.
