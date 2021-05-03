@@ -2,7 +2,7 @@
 
 This is the Backend that servers a few functionalities for the India Vaccine portal:
 
-1. [Search for CVCs](https://github.com/IndiaVaccineIN/api_server/wiki/CVC-Search-Flow) on [IndiaVaccine.in](https://www.indiavaccine.in/).
+1. [Search for CVCs](https://github.com/IndiaVaccineIN/api_server/wiki/CVC-Search-Flow) (Covid Vaccination Centers) on [IndiaVaccine.in](https://www.indiavaccine.in/).
 2. [Data Scraping](https://github.com/IndiaVaccineIN/api_server/wiki/Data-Scraper) from the CoWIN and other APIs. 
 3. Enables Volunteer Flows like calling, verifying and updating CVC information.
 
