@@ -1,6 +1,6 @@
 # Scraper
 
-Scraper code is present in the `scraper` subdirectory.
+Scraper code is present in the top-level `scraper` directory.
 
 1. Fetch District and State Mapping
 2. For each state get public reports from the [CoWin Reports API](https://api.cowin.gov.in/api/v1/reports/v2/getPublicReports)
