@@ -1,7 +1,2 @@
-# High Level Flow
-
-[![IndiaVaccine CVC Search Flow](https://www.planttext.com/api/plantuml/svg/LK_B2W8n3BpdAqBl_i0UH5rPy20eelVqeIxMTccpYdzlkdG5RydCP6Qooao9nwS7u9wzGzLUMZmvIkQEdOzl1K26Oq9rpYuff8oZ3338MM_wWGAZwb8Cx8ATw6jT_YNhmqviqwjwQ3AFeh74f2bBxZw6Mznk9jPgW9A2Y-NFhfbRIK6OmIAeLWssv3rAJeOA5TRg1e-ZIny0M0achtu1)](https://www.planttext.com/?text=LK_B2W8n3BpdAqBl_i0UH5rPy20eelVqeIxMTccpYdzlkdG5RydCP6Qooao9nwS7u9wzGzLUMZmvIkQEdOzl1K26Oq9rpYuff8oZ3338MM_wWGAZwb8Cx8ATw6jT_YNhmqviqwjwQ3AFeh74f2bBxZw6Mznk9jPgW9A2Y-NFhfbRIK6OmIAeLWssv3rAJeOA5TRg1e-ZIny0M0achtu1)
-
-1. User searches CVC on the website.
-2. Website queries the search API endpoints.
-3. API server queries the MongoDB for matching CVCs
+302 Moved Permanently HTTP/1.0
+Location: <https://app.gitbook.com/@india-vaccine-project/s/docs/engineering/backend-architecture/cvc-search-flow>
